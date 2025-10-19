@@ -631,7 +631,8 @@ pub(crate) mod promise {
 }
 
 pub(crate) mod vitest {
-    pub mod no_conditional_tests;
+        pub mod valid_title;
+pub mod no_conditional_tests;
     pub mod no_import_node_test;
     pub mod prefer_to_be_falsy;
     pub mod prefer_to_be_object;
@@ -1258,6 +1259,7 @@ oxc_macros::declare_all_lint_rules! {
     vitest::prefer_to_be_object,
     vitest::prefer_to_be_truthy,
     vitest::require_local_test_context_for_concurrent_snapshots,
+    vitest::valid_title,
     vue::define_props_destructuring,
     vue::define_emits_declaration,
     vue::define_props_declaration,
